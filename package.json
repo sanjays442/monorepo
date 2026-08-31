@@ -19,7 +19,7 @@
     "test": "echo \"Run tests from workspace packages individually\""
   },
   "devDependencies": {
-    "concurrently": "^9.2.1",
+    "concurrently": "^9.2.4",
     "eslint": "^9.39.1",
     "prettier": "^3.7.3",
     "typescript": "^5.9.3"
